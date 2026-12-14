@@ -37,7 +37,7 @@ pnpm install
 pnpm run dev
 ```
 
-Abrir `http://localhost:5173` · Login: `admin@spiderdiag.com` / `Admin123!`
+Abrir `http://localhost:5173` · Login: <tu-usuario-admin> / <tu-contraseña>
 
 ## Requisitos (CachyOS / Arch Linux)
 
@@ -45,7 +45,7 @@ Abrir `http://localhost:5173` · Login: `admin@spiderdiag.com` / `Admin123!`
 sudo pacman -S docker docker-compose git base-devel python python-pip pnpm mariadb
 sudo mariadb-install-db --user=mysql --basedir=/usr --datadir=/var/lib/mysql
 sudo systemctl start mariadb
-sudo mariadb -e "CREATE DATABASE IF NOT EXISTS spiderdiag; CREATE USER IF NOT EXISTS 'spiderdiag'@'localhost' IDENTIFIED BY 'SpiderDiag2024!'; GRANT ALL PRIVILEGES ON spiderdiag.* TO 'spiderdiag'@'localhost'; FLUSH PRIVILEGES;"
+sudo mariadb -e "CREATE DATABASE IF NOT EXISTS spiderdiag; CREATE USER IF NOT EXISTS 'spiderdiag'@'localhost' IDENTIFIED BY '<tu-contraseña-de-base-de-datos>'; GRANT ALL PRIVILEGES ON spiderdiag.* TO 'spiderdiag'@'localhost'; FLUSH PRIVILEGES;"
 ```
 
 ## Conexión OBD-II
@@ -152,7 +152,7 @@ clients ──< vehicles ──< diagnostics
 ```
 
 - 10 tablas con índices, FK e integridad referencial
-- Seed inicial: roles (3) + admin (admin@spiderdiag.com / Admin123!)
+- Seed inicial: roles (3) + admin <tu-usuario-admin> / <tu-contraseña>
 
 ## Módulos
 
